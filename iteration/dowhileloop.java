@@ -2,10 +2,11 @@
 
 public class dowhileloop {
     public static void main(String[] args) {
-        int t=100;
+        int t=100; //initialiation
         do {
             System.out.println("i: "+t);
-        } while (t>100);
+            t++; //increment
+        } while (t>100); //false condition
     }
     
 }

@@ -1,4 +1,7 @@
-package PACKAGE_NAME;
-
 public class Array {
+    public static void main(String[] args) {
+        int array[] ={1,2,34,5};
+        System.out.println(array[3]);
+        System.out.println(array);
+    }
 }
